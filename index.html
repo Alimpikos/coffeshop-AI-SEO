@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Жаровня — кофейня и обжарка</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fall" aria-hidden="true"></canvas>
+<div class="wrap">
+<header><a class="logo" href="#">Жаровня</a>
+<div><nav><a href="#menu">Меню</a><a href="#beans">Зерно</a><a href="#blog">Блог</a><a href="#visit">Как найти</a></nav><a class="cartlink" href="#cart">Корзина<span id="cc">0</span></a></div></header>
+<div id="view" hidden></div>
+
+<main>
+<div class="hero">
+<div>
+<h1>Кофе, обжаренный сегодня утром</h1>
+<p class="lead">Маленькая обжарочная и кофейня в центре города. Жарим партиями по 6 кг и продаём зерно не старше десяти дней.</p>
+<a class="btn" href="#menu">Смотреть меню</a><a class="btn alt" href="#beans">Купить зерно</a>
+</div>
+<svg class="cup" viewBox="0 0 240 260" role="img" aria-label="Чашка кофе с паром">
+<g class="steam"><path d="M90 70c-14-16 14-26 0-44"/><path d="M122 70c-14-16 14-26 0-44"/><path d="M154 70c-14-16 14-26 0-44"/></g>
+<path d="M50 100h150v60a60 60 0 0 1-60 60h-30a60 60 0 0 1-60-60z" fill="var(--green)"/>
+<path d="M200 118h12a26 26 0 0 1 0 52h-18" fill="none" stroke="var(--green)" stroke-width="14"/>
+<ellipse cx="125" cy="100" rx="75" ry="12" fill="var(--ink)"/>
+<ellipse cx="125" cy="236" rx="100" ry="10" fill="var(--surface)"/>
+</svg>
+</div>
+
+<section id="menu">
+<h2>Меню</h2>
+<p class="sub">Молоко — коровье, овсяное или кокосовое, без доплаты.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<ul class="menu" id="list"></ul>
+</section>
+</main>
+</div>
+
+<section class="beans" id="beans"><div class="wrap">
+<h2>Зерно с собой</h2>
+<p class="sub">Пакеты по 250 г. Дату обжарки печатаем на каждом.</p>
+<div class="grid">
+<div class="bag"><h3>Эфиопия Гуджи</h3><p class="o">Светлая обжарка</p><p>Персик, жасмин, чёрный чай. Для воронки и аэропресса.</p><span class="price">890 ₽</span></div>
+<div class="bag"><h3>Колумбия Уила</h3><p class="o">Средняя обжарка</p><p>Карамель, красное яблоко, молочный шоколад. Подходит для всего.</p><span class="price">760 ₽</span></div>
+<div class="bag"><h3>Бразилия Серрадо</h3><p class="o">Темнее средней</p><p>Орех, какао, цедра. Основа нашего эспрессо.</p><span class="price">690 ₽</span></div>
+</div></div></section>
+
+<div class="wrap">
+<section id="visit">
+<div class="visit">
+<div>
+<h2>Как нас найти</h2>
+<dl>
+<dt>Адрес</dt><dd>ул. Школьная, 7, вход со двора</dd>
+<dt>Часы работы</dt><dd>Пн–Пт 8:00–21:00<br>Сб–Вс 9:00–22:00</dd>
+<dt>Телефон</dt><dd>+7 (900) 000-00-00</dd>
+</dl>
+</div>
+<div>
+<h2>Новые партии</h2>
+<p class="sub">Раз в две недели пишем, какое зерно только что обжарили.</p>
+<form id="f"><input type="email" id="em" placeholder="Ваш e-mail" aria-label="E-mail" required><button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:700">Подписаться</button></form>
+<div id="ok" role="status"></div>
+</div>
+</div>
+</section>
+<footer>© 2026 Жаровня. Кофейня и обжарка.</footer>
+</div>
+
+<button id='chatBtn' class='chatbtn' aria-expanded='false' aria-controls='chatPanel'>Чат с поддержкой</button>
+<div id='chatPanel' class='chatpanel' role='dialog' aria-label='Чат поддержки' hidden><div class='ch'><button id='chback' aria-label='Назад' hidden>←</button><b id='cht'>Поддержка Жаровни</b><button id='chx' aria-label='Закрыть'>×</button></div><div id='chb' class='cbody' aria-live='polite'></div><form id='chf'><input id='chi' maxlength='1000' placeholder='Ваше сообщение' aria-label='Сообщение' autocomplete='off'><button>Отправить</button></form></div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
